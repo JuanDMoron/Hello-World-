@@ -1,0 +1,500 @@
+{
+ "mes": "Rodaje 5",
+ "titulo": "Rodaje 5",
+ "subtitulo": "4 guiones + 1 extra",
+ "etiqueta_semana": "Orden",
+ "lead": "Guiones de diciembre para grabar esta semana. El orden de las páginas es el orden sugerido: primero oficina, después el lote. De extra va V2 “¿Cuánto es lo menos?”, que quedó pendiente del rodaje anterior.",
+ "categorias": {
+  "edu": "E1 ¿Qué incluye el precio?",
+  "ent": "T3 La mejor venta de mi vida · T2 La cliente",
+  "ven": "V1 Un dealer nos compró 10 carros · V2 ¿Cuánto es lo menos? (extra)"
+ },
+ "guiones": [
+  {
+   "w": 1,
+   "cat": "edu",
+   "code": "E1",
+   "title": "¿Qué incluye el precio?",
+   "pilar": "Educación",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia.",
+   "planos": [
+    {
+     "desc": "Daniela en su escritorio con una factura de ejemplo (datos tapados), a cámara, tono cómplice",
+     "lineas": [
+      "“¿Viste un carro en $[PRECIO] y crees que eso es todo lo que pagas?...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata",
+     "lineas": [
+      "“...te explico qué más va en la factura, para que no haya sorpresas.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Detalle: el dedo sobre la línea del precio",
+     "lineas": [
+      "“Primero, el precio del carro. El que ves en la página.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Detalle: la línea de taxes",
+     "lineas": [
+      "“Después, los taxes.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Detalle: las líneas de fees",
+     "lineas": [
+      "“Y luego, los fees: el dealer fee y el title fee.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vuelve a Daniela, plano medio",
+     "lineas": [
+      "“Precio, taxes y fees. Eso es todo. Y si alguien no te lo explica antes de pagar, pregunta.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“Escríbenos el carro que te interesa y te decimos el total antes de que vengas.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "★ Esto te puede costar dinero... / ...si no sabes qué va en la factura.",
+    "¿Viste un carro en $[PRECIO] y crees que eso es todo?... / ...te explico.",
+    "★ Nadie te dice esto... / ...hasta que llegas a pagar.",
+    "El precio vs. lo que de verdad pagas.",
+    "¿Qué es el dealer fee? Te lo explico en 30 segundos."
+   ],
+   "ctas": [
+    "Escríbenos el carro que te interesa y te mandamos el total antes de que vengas.",
+    "Guárdalo para cuando vayas a comprar.",
+    "¿Te han cobrado algo que nadie te explicó? Cuéntanos.",
+    "Pregunta el total por DM, sin compromiso.",
+    "Mira el inventario en aeofmiami.com."
+   ],
+   "notes": [
+    "versión sin montos: no se dicen porcentajes ni cifras, solo qué va en la factura. Así se graba sin esperar datos. Usar una factura de ejemplo hecha por AE o una real con los datos tapados.",
+    "conviene publicarlo antes que T3 (“le cobré todos los fees”) y V2 (“¿cuánto es lo menos?”): así esos chistes se entienden y AE queda como el que explica todo."
+   ]
+  },
+  {
+   "w": 2,
+   "cat": "ent",
+   "code": "T3",
+   "title": "La mejor venta de mi vida",
+   "pilar": "Entretenimiento (sketch)",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 1, grabado con una cabra en lugar de Daniela).",
+   "planos": [
+    {
+     "desc": "Puerta de la oficina de AE. Daniela despide a un cliente que sale (solo se ve de espaldas), sonrisa de vendedora",
+     "lineas": [
+      "“¡Gracias! ¡Que tengas un buen día!”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Se cierra la puerta. Daniela cambia la cara, mira a cámara y arranca a caminar por el taller (la cámara la sigue). Tono de confesión",
+     "lineas": [
+      "“No le mostré todos los detalles del carro... no le coticé partes, ni le di estimados de reparación...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pasando por el lote",
+     "lineas": [
+      "“...no le hice ningún descuento... le cobré taxes, dealer fee, title fee y cualquier otro fee que se me ocurrió...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al letrero de AE",
+     "lineas": [
+      "“...pagó cash, y le dije que tiene que esperar 30 días para el carro y el título.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Se sienta en su escritorio, satisfecha, a cámara",
+     "lineas": [
+      "“Vamos a ver si les gusta que les hagan lo mismo que ellos nos hacen a nosotros.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Agarra el teléfono, emocionada",
+     "lineas": [
+      "“¿Aló? ¡No me lo vas a creer... la mejor venta de mi vida!”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Remate: close-up de la tarjeta del cliente en la mano de Daniela. Texto: “Era un dealer 😏”. Card final",
+     "lineas": [
+      "“¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Texto: Cuando un dealer viene a comprarnos...",
+    "Texto: POV: por fin le vendimos a un dealer",
+    "Texto: Le hice a un dealer lo mismo que nos hacen a nosotros",
+    "★ No debería estar diciendo esto...",
+    "Texto: La venta más satisfactoria del año"
+   ],
+   "ctas": [
+    "Card: ¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com",
+    "Caption: Si no eres dealer, te tratamos bien 😂",
+    "Caption: Etiqueta al dealer que necesita ver esto.",
+    "Caption: Aquí te enseñamos el carro completo antes de pagar.",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos."
+   ],
+   "notes": [
+    "leí la idea así: el cliente era un dealer y Daniela le “devuelve” lo que los dealers y subastas le hacen a AE. El remate de la tarjeta lo propongo yo (en el video sale una licencia). Si la idea del manager era otra, se ajusta el final. No mostrar datos reales de nadie: usar una tarjeta de utilería.",
+    "riesgo de marca: Daniela dice todo lo contrario de lo que AE hace. El texto “Era un dealer” y el card final tienen que verse claros para que nadie lo tome en serio. Se quitaron las groserías del audio. Confirmar con Pablo antes de grabar."
+   ]
+  },
+  {
+   "w": 3,
+   "cat": "ven",
+   "code": "V1",
+   "title": "Un dealer nos compró 10 carros",
+   "pilar": "Ventas / Confianza",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 3, grabado con una cabra en lugar de Daniela).",
+   "planos": [
+    {
+     "desc": "Daniela frente a la pantalla con la lista de compras (datos tapados), a cámara",
+     "lineas": [
+      "“Un dealer nos acaba de comprar 10 carros...” [CONFIRMAR]"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata, se gira a cámara",
+     "lineas": [
+      "“...y los compró al mismo precio que tú los ves en nuestra página.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Recorrido rápido por el lote: carros chocados uno tras otro, 2 segundos cada uno",
+     "lineas": [
+      "“Tú puedes comprar para reparar y ahorrar... para exportar... o para aprovechar una buena oportunidad de negocio.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela caminando entre los carros, a cámara",
+     "lineas": [
+      "“Porque donde algunos ven carros chocados... otros ven margen. Y oportunidad.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al letrero de AE",
+     "lineas": [
+      "“No tienes que ser dealer para venir a verlos.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“Visita aeofmiami.com y encuentra tu próxima oportunidad.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Un dealer nos acaba de comprar 10 carros... / ...al mismo precio que tú los ves en la página.",
+    "★ Casi no publico esto... / ...un dealer nos compró 10 carros.",
+    "★ Apuesto a que no sabías esto... / ...los dealers compran aquí.",
+    "Lo que un dealer sabe y tú todavía no.",
+    "Donde algunos ven carros chocados... / ...otros ven negocio."
+   ],
+   "ctas": [
+    "Visita aeofmiami.com y encuentra tu próxima oportunidad.",
+    "No tienes que ser dealer: ven a verlos.",
+    "Escríbenos y te ayudamos a escoger.",
+    "¿Para qué comprarías tú: reparar, exportar o revender? Comenta.",
+    "El mismo precio para todos. Ven al lote."
+   ],
+   "notes": [
+    "el dato tiene que ser real: confirmar cuántos carros fueron y que pagó el precio de la página. Si el número es otro, se cambia en el hook. No mostrar el nombre del dealer ni sus datos.",
+    "no prometer ganancias: “ven margen” es lo que ve el comprador, no una promesa de AE. No decir cuánto se gana."
+   ]
+  },
+  {
+   "w": 4,
+   "cat": "ent",
+   "code": "T2",
+   "title": "La cliente",
+   "pilar": "Entretenimiento (sketch, idea de Juan)",
+   "dur": "~30-35s",
+   "nuevo": false,
+   "ref": "Idea de Juan (borrador guardado de noviembre).",
+   "planos": [
+    {
+     "desc": "Entrada del lote. Daniela llega caminando con lentes de sol, cartera y el teléfono en la oreja. Tono meloso, de sugar baby. Texto en pantalla: “POV: la cliente que todos subestiman”",
+     "lineas": [
+      "“Sí, papi... la camioneta cuesta 50 mil. Aquí la estoy viendo.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Se recuesta en la camioneta más brillante del lote y juega con el pelo",
+     "lineas": [
+      "“¿Ya me lo depositaste?... Ay, qué bello. Gracias, mi amor. Besitos, besitos.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Close-up: cuelga, guarda el teléfono y se quita los lentes. La música se corta. Le cambia la cara por completo",
+     "lineas": [
+      "(sin diálogo)"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Llega el vendedor sonriendo y señala la camioneta. Daniela, seria, pasa de largo y señala tres carros con golpe",
+     "lineas": [
+      "Vendedor: “¿Qué tal? ¿Te la voy preparando?”",
+      "Daniela: “No. Voy a querer este... este... y aquel.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vendedor, confundido. Ella ya va caminando hacia la oficina",
+     "lineas": [
+      "Vendedor: “¿Esos tres?”",
+      "Daniela: “Ve preparando los papeles. La grúa ya viene en camino.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "El vendedor la alcanza",
+     "lineas": [
+      "Vendedor: “Pero... ¿no te ibas a llevar la camioneta?”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Ella se para, se vuelve a poner los lentes y lo mira. Tono de empresaria que sabe lo que hace",
+     "lineas": [
+      "“Mi amor, estos los reparo, los vendo... y la camioneta me la compro yo. Este es mi negocio. Tú preocúpate por el tuyo.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Plano abierto: ella se va caminando, el vendedor se queda sin palabras. Si hay grúa, entra en este plano. Card final",
+     "lineas": [
+      "“¿Compras para reparar y revender? aeofmiami.com”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "POV: la cliente que todos subestiman",
+    "Nunca juzgues a una cliente por su llamada",
+    "Cuando el vendedor cree que viene por la camioneta...",
+    "★ No vas a creer lo que acabo de escuchar en el lote...",
+    "★ Se supone que no escucharas esta llamada..."
+   ],
+   "ctas": [
+    "Card: ¿Compras para reparar y revender? aeofmiami.com",
+    "Caption: Aquí no juzgamos. Aquí vendemos.",
+    "Caption: Etiqueta a la empresaria que conoces.",
+    "Caption: Ven por uno... o por tres.",
+    "Caption: Tu negocio empieza en el lote. aeofmiami.com"
+   ],
+   "notes": [
+    "el chiste es el cambio de actitud: corte de música en el Plano 3 y los lentes (se los quita al colgar, se los pone para la frase final). Vendedor: alguien real del equipo. Los tres carros con golpes visibles, para el contraste con la camioneta.",
+    "la frase final no da cifras de ganancia (regla de AE). Versión original de Juan, si Pablo la aprueba: “Estos carros los reparo, los vendo y les saco más de 50 mil.”"
+   ]
+  },
+  {
+   "w": 5,
+   "cat": "ven",
+   "code": "V2",
+   "title": "¿Cuánto es lo menos?",
+   "pilar": "Ventas (sketch)",
+   "dur": "~45s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 5, grabado con una cabra en lugar de Daniela). POV del cliente, con acento venezolano.",
+   "planos": [
+    {
+     "desc": "POV del cliente llegando al lote (voz en off). Daniela lo recibe",
+     "lineas": [
+      "Cliente: “Buenas tardes. ¿Ustedes son los que venden carros chocados?”",
+      "Daniela (irónica, señalando el lote lleno): “No, chamo, los tenemos de adorno.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela lo lleva hacia un carro",
+     "lineas": [
+      "Cliente: “Es que yo vine porque vi este en internet en $[PRECIO].”",
+      "Daniela: “Y en $[PRECIO] está. Aquí el precio que ves es el precio.” [CONFIRMAR]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Caminando junto al carro",
+     "lineas": [
+      "Cliente: “Ajá, pero explícame qué es lo que ustedes hacen aquí, porque yo veo esos carros todos chocados...”",
+      "Daniela: “Mi pana, sí, son carros chocados. Los compramos, tú los ves y tú decides qué reparas.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al carro. Daniela abre la puerta y lo prende",
+     "lineas": [
+      "Cliente: “¿Y este prende?”",
+      "Daniela: “¿Cómo me vas a preguntar eso? Míralo por dentro.” [CONFIRMAR que prende]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Interior: close-up del tablero",
+     "lineas": [
+      "Daniela: “[X] millas.” [CONFIRMAR]",
+      "Cliente: “Épale, verdad que está fino. Y las bolsas se ven bien y todo... pero, ¿cuánto es lo menos?”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela lo mira seria... y después se ríe y cambia",
+     "lineas": [
+      "“¿Lo menos? Lo menos es que te saque del lote, ¿oíste?... Mira, como eres pana... te lo dejo en el precio que está. Y si te gusta otro, me dices y lo vemos.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre: Daniela a cámara",
+     "lineas": [
+      "“Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "“¿Ustedes son los que venden carros chocados?” / “No, chamo, los tenemos de adorno.”",
+    "Texto: POV: el cliente venezolano negociando",
+    "Texto: La pregunta que más escuchamos: ¿cuánto es lo menos?",
+    "★ Tengo una pregunta... / ...¿cuánto es lo menos?",
+    "Texto: Cuando el cliente te pregunta si el carro prende..."
+   ],
+   "ctas": [
+    "Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.",
+    "Caption: Pregunta cuánto es lo menos... por DM 😏",
+    "Caption: Ven a verlo y lo prendes tú mismo.",
+    "Caption: Etiqueta al pana que siempre pregunta “¿cuánto es lo menos?”",
+    "Caption: Este y otros en aeofmiami.com."
+   ],
+   "notes": [
+    "en vez de “el precio de internet es mentira” (idea del manager), Daniela dice “en ese precio está”: regla de AE de precio real. Sin groserías y sin lo del dealer fee: el chiste es que no hay descuento. Precio, millas, que prende y airbags: del carro real, confirmados hoy. El cliente va en off, con acento venezolano."
+   ],
+   "estado": "EXTRA — SI DA EL TIEMPO"
+  }
+ ],
+ "checklist": [],
+ "grabacion": {},
+ "banco": {
+  "E1": {
+   "hooks": [
+    "¿Qué es el dealer fee? Te lo explico.",
+    "Lo que nadie te explica antes de pagar un carro.",
+    "La factura de un carro, explicada en 30 segundos.",
+    "★ Apuesto a que no sabías esto... / ...de lo que va en una factura.",
+    "Antes de pagar, mira esto."
+   ],
+   "ctas": [
+    "Pregunta el total por DM antes de venir.",
+    "Guárdalo para tu próxima compra.",
+    "Mándaselo a quien está por comprar carro.",
+    "¿Qué otra parte de la factura no entiendes? Comenta.",
+    "El inventario está en aeofmiami.com."
+   ]
+  },
+  "T3": {
+   "hooks": [
+    "Texto: Hoy le vendí a un dealer...",
+    "Texto: Le di de su propia medicina 😏",
+    "Texto: Cuando el cliente es un dealer",
+    "Texto: Lo que hacen los dealers... pero al revés",
+    "Texto: La venta que esperé todo el año"
+   ],
+   "ctas": [
+    "Caption: Tranquilo, a ti te enseñamos todo 😂",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos.",
+    "Caption: Etiqueta a tu amigo dealer.",
+    "Caption: Aquí ves el carro completo antes de pagar.",
+    "Caption: aeofmiami.com"
+   ]
+  },
+  "V1": {
+   "hooks": [
+    "10 carros. Un dealer. Mismo precio que tú ves.",
+    "★ No vas a creer lo que acaba de pasar... / ...un dealer se llevó 10 carros.",
+    "Los dealers ya lo saben. ¿Y tú?",
+    "El precio de la página es el mismo para todos.",
+    "¿Para qué comprarías un carro chocado?"
+   ],
+   "ctas": [
+    "Ven a ver lo que queda en el lote.",
+    "Escríbenos y te ayudamos a escoger el tuyo.",
+    "Comenta: ¿reparar, exportar o revender?",
+    "Etiqueta a quien busca un negocio.",
+    "Inventario en aeofmiami.com."
+   ]
+  },
+  "T2": {
+   "hooks": [
+    "Ella no vino por la camioneta.",
+    "Plot twist en el lote",
+    "La llamada vs. la compra",
+    "Cuando la cliente sabe más que el vendedor",
+    "Empresaria en modo incógnito"
+   ],
+   "ctas": [
+    "Caption: ¿Tú también compras para revender? Cuéntanos.",
+    "Caption: Los papeles los hacemos nosotros. Tú encárgate del negocio.",
+    "Caption: ¿Sugar baby o empresaria? ¿Por qué no las dos?",
+    "Caption: Escríbenos y te armamos tu lote de carros.",
+    "Caption: Nunca subestimes a quien llega con lentes de sol."
+   ]
+  },
+  "V2": {
+   "hooks": [
+    "La pregunta que más escuchamos en el lote...",
+    "Texto: Cuando el cliente es venezolano y quiere negociar",
+    "“¿Y este prende?” / “¿Cómo me vas a preguntar eso?”",
+    "Texto: POV: llegaste al lote a regatear",
+    "★ No vas a creer lo que me preguntó este cliente..."
+   ],
+   "ctas": [
+    "Caption: ¿Tú también preguntas cuánto es lo menos? 😂",
+    "Caption: El precio que ves es el precio. aeofmiami.com",
+    "Caption: Ven a prenderlo tú mismo.",
+    "Caption: Etiqueta al que siempre regatea.",
+    "Caption: Escríbenos por DM el carro que te gustó."
+   ]
+  }
+ }
+}
