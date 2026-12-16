@@ -13,7 +13,7 @@ Calidad sobre volumen. 10 prospectos con señal real valen más que 50 nombres d
 
 - **Oferta:** paquete mensual $1,500/mes, 12 videos (3 por semana), 2 rodajes de 2 horas, contrato mínimo 3 meses. Se paga completo por adelantado: 50% para apartar el cupo y el resto antes del primer rodaje. Prueba: Día de contenido $800 (6 piezas, 3-4 h), aparte, no se descuenta del mensual. Datos completos en `.claude/skills/la-nostra-outreach/references/voz-juan.md`.
 - **Capacidad:** máximo 4 clientes. Hoy: Fugato (restaurante) y AE of Miami (dealer). Quedan 2 cupos.
-- **Meta:** 2 clientes firmados y pagados antes del 16 de diciembre de 2026.
+- **Meta:** 2 clientes del paquete mensual que arranquen en febrero 2027 (la meta original era cerrar antes del 16 de diciembre de 2026).
 - **CRM:** https://claude.ai/artifact/NRpW1MrCrfLpbKye4PmeLh, colección `prospectos` (ver esquema abajo). Copia local: `prospeccion/prospectos.csv`.
 
 ## A quién buscar (ICP)
@@ -101,4 +101,4 @@ Estados que usa la página: Por verificar, Listo para DM, Contactado, Follow-up 
 - No inventes señales, fechas, platos ni autos. Si no lo viste en una fuente, no existe. Fecha sin confirmar = dilo en `senal`.
 - Primer mensaje: el problema del cliente y la solución. Nunca precio ni link.
 - Idioma del DM = idioma en que publica el negocio. Si no se sabe, inglés para restaurantes nuevos, y marca `[EDITABLE]`.
-- Desde el 17 de diciembre de 2026, no agregues más prospectos para esta operación: avisa a Juan y pregúntale si sigue la prospección para febrero.
+- La prospección sigue después del 16 de diciembre de 2026 (Juan lo pidió): corre hasta que Juan diga que pare.
