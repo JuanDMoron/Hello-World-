@@ -3,87 +3,15 @@
  "titulo": "Rodaje 7",
  "subtitulo": "5 guiones + regalo de fin de año",
  "etiqueta_semana": "Orden",
- "lead": "Guiones de diciembre que faltan por grabar: los 4 del rodaje del domingo y “La mejor venta de mi vida”, que quedó pendiente. Al final va R1 “Gracias, 2026”, el video de fin de año que La Nostra le regala a AE. El orden de las páginas es el orden sugerido: primero la oficina, después el lote.",
+ "lead": "Guiones de diciembre para hoy. E3 queda para otro día (falta la respuesta de Pablo) y entra V4 “La jefa no vino hoy”, con Mario, que se graba sin Daniela. Al final va R1 “Gracias, 2026”, el video de fin de año que La Nostra le regala a AE. El orden de las páginas es el orden sugerido.",
  "categorias": {
-  "edu": "E3 ¿Cuánto tarda el título?",
+  "edu": "— (E3 queda para otro rodaje)",
   "ent": "T3 La mejor venta de mi vida · T4 Querido Santa · R1 Gracias, 2026 (regalo)",
-  "ven": "V3 Oportunidad de inversión · V2 ¿Cuánto es lo menos?"
+  "ven": "V3 Oportunidad de inversión · V4 La jefa no vino hoy (nuevo) · V2 ¿Cuánto es lo menos?"
  },
  "guiones": [
   {
    "w": 1,
-   "cat": "edu",
-   "code": "E3",
-   "title": "¿Cuánto tarda el título?",
-   "pilar": "Educación",
-   "dur": "~25-30s",
-   "nuevo": false,
-   "ref": "Sin trend de referencia — idea propia.",
-   "planos": [
-    {
-     "desc": "Daniela con un sobre de título en la mano, a cámara",
-     "lineas": [
-      "“Pagaste tu carro... ¿y el título cuándo?...”"
-     ],
-     "corte": false
-    },
-    {
-     "desc": "Remata",
-     "lineas": [
-      "“...te explico cómo funciona aquí.”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Oficina, papeles sobre el escritorio",
-     "lineas": [
-      "“Cuando compras aquí, el título [CONFIRMAR: se entrega el mismo día / tarda X días], porque [CONFIRMAR la razón: viene de la subasta, trámite del estado].”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Detalle: un mapa o el título de otro estado",
-     "lineas": [
-      "“Si el carro va para otro estado o para exportar, [CONFIRMAR qué cambia].”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Vuelve a Daniela, plano medio",
-     "lineas": [
-      "“Antes de que pagues, te decimos cuándo lo vas a tener.” [CONFIRMAR]"
-     ],
-     "corte": false
-    },
-    {
-     "desc": "Cierre fijo a cámara",
-     "lineas": [
-      "“Pregúntanos por el carro que te interesa y te decimos cuándo estaría listo su título.”"
-     ],
-     "corte": false
-    }
-   ],
-   "hooks": [
-    "Pagaste tu carro... / ...¿y el título cuándo?",
-    "★ La mayoría va a ignorar esto... / ...hasta que necesita el título.",
-    "★ Apuesto a que no sabías esto... / ...del título de un carro salvage.",
-    "La pregunta que nadie hace antes de pagar.",
-    "Sin título no hay carro. Te explico."
-   ],
-   "ctas": [
-    "Pregúntanos por el carro que te interesa y te decimos cuándo estaría listo su título.",
-    "Guárdalo para cuando vayas a comprar.",
-    "¿Te tocó esperar un título una eternidad? Cuéntanos.",
-    "Escríbenos por DM y te explicamos el proceso.",
-    "Mira el inventario en aeofmiami.com."
-   ],
-   "notes": [
-    "casi todo este guion depende de lo que confirme Pablo. Si no hay una respuesta clara sobre los tiempos del título, no se graba.",
-    "conviene publicarlo cerca de T3 (“tienes que esperar 30 días para el título”): así queda claro que AE sí explica los tiempos."
-   ]
-  },
-  {
-   "w": 2,
    "cat": "ent",
    "code": "T3",
    "title": "La mejor venta de mi vida",
@@ -162,7 +90,7 @@
    ]
   },
   {
-   "w": 3,
+   "w": 2,
    "cat": "ven",
    "code": "V3",
    "title": "Oportunidad de inversión",
@@ -246,6 +174,92 @@
     "puede ser una serie fija (“Oportunidad de inversión #1, #2…”) con un carro distinto cada vez. El puntaje es la opinión de Daniela.",
     "la regla de AE es no dar costos de reparación sin una evaluación real: los $[X] tienen que salir de una cotización real del taller (mostrarla en pantalla) y el precio de la calle, de publicaciones reales de Marketplace (pantallazo). Decir “según la cotización” y “alrededor de”; nunca “queda perfecta”. Si Pablo no quiere mostrar cifras de reparación, se quita el Plano 5."
    ]
+  },
+  {
+   "cat": "ven",
+   "code": "V4",
+   "title": "La jefa no vino hoy",
+   "pilar": "Ventas (sketch con Mario, sin Daniela)",
+   "dur": "~35-40s",
+   "nuevo": true,
+   "ref": "Idea de Juan, basada en el meme de dealer “el jefe no está, todo en oferta”. Mario a cámara, en tono de complicidad.",
+   "planos": [
+    {
+     "desc": "Entrada del lote. Mario mira para los lados y le habla bajito a la cámara. Texto: “POV: la jefa no vino hoy”",
+     "lineas": [
+      "Mario: “La jefa no vino hoy...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata con una sonrisa de travieso",
+     "lineas": [
+      "Mario: “...y por eso hoy voy a dar descuentos.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Mario junto al carro 1. Texto: [Año · Marca · Modelo] · precio de antes tachado → precio nuevo en grande. Sonido de caja registradora",
+     "lineas": [
+      "Mario: “Este [modelo] está en $[PRECIO DE PÁGINA]... lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 2, mismo encuadre y mismo texto",
+     "lineas": [
+      "Mario: “Este otro está en $[PRECIO DE PÁGINA]... lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 3, mismo encuadre",
+     "lineas": [
+      "Mario: “Y este... de $[PRECIO DE PÁGINA] lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carros 4 y 5, más rápido: Mario solo señala y el texto hace el trabajo, al ritmo de la música",
+     "lineas": [
+      "Texto en pantalla: [Modelo] · $[ANTES] → $[NUEVO] (uno por carro)"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Remate: suena el teléfono de Mario. Close-up de la pantalla: “JEFA 📞”. Mario contesta, nervioso",
+     "lineas": [
+      "Mario: “¡Hola, jefa! No, no... aquí todo tranquilo.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Card final: “Precios válidos hasta [fecha] · aeofmiami.com”",
+     "lineas": [
+      "Mario (bajito, a cámara): “Escríbenos antes de que regrese la jefa.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "“La jefa no vino hoy...” / “...y por eso voy a dar descuentos.”",
+    "Texto: POV: el vendedor se quedó solo en el lote",
+    "★ No debería estar diciendo esto... / ...pero la jefa no vino hoy.",
+    "Cuando la jefa no está, los precios bajan.",
+    "★ Se supone que no vieras esto..."
+   ],
+   "ctas": [
+    "Escríbenos antes de que regrese la jefa.",
+    "Caption: Precios válidos hasta [fecha]. aeofmiami.com",
+    "Caption: Etiqueta a quien necesita carro antes de que vuelva la jefa 😂",
+    "Caption: Comenta cuál te llevas.",
+    "Caption: Shhh... no le digan a Daniela."
+   ],
+   "notes": [
+    "los carros y los precios salen de la página (Juan los pasa); en el guion quedan en gris para completar. Los descuentos tienen que ser reales y aprobados por Pablo (regla de AE: precio real, nada de urgencia inventada), con fecha de validez en pantalla. [CONFIRMAR descuentos y fecha]",
+    "edición: precio de antes tachado y el nuevo en grande, sonido de caja registradora en cada carro, cortes al beat. Se graba sin Daniela; si ella está, el remate alternativo es que llegue de sorpresa en vez de la llamada."
+   ],
+   "w": 3
   },
   {
    "w": 4,
@@ -507,22 +521,6 @@
  "checklist": [],
  "grabacion": {},
  "banco": {
-  "E3": {
-   "hooks": [
-    "El título: la parte que nadie pregunta.",
-    "★ Esto te puede costar dinero... / ...si no preguntas por el título.",
-    "¿Y si el carro va para otro estado?",
-    "Antes de pagar, pregunta esto.",
-    "Título salvage: cuánto tarda y por qué."
-   ],
-   "ctas": [
-    "Guárdalo para tu próxima compra.",
-    "Pregúntanos por DM por cualquier carro.",
-    "Mándaselo a quien está por comprar.",
-    "¿Qué otra duda tienes del título? Comenta.",
-    "Inventario en aeofmiami.com."
-   ]
-  },
   "T3": {
    "hooks": [
     "Texto: Hoy le vendí a un dealer...",
@@ -601,6 +599,22 @@
     "Caption: Etiqueta a alguien del equipo.",
     "Caption: Feliz año nuevo 🥂 aeofmiami.com",
     "Caption: Lo que viene en 2027 va a estar mejor."
+   ]
+  },
+  "V4": {
+   "hooks": [
+    "Texto: Mientras la jefa no está...",
+    "Texto: Descuentos no autorizados 😂",
+    "El día que Mario se quedó a cargo.",
+    "Texto: Hoy manda Mario",
+    "Texto: Precios de “la jefa no vino”"
+   ],
+   "ctas": [
+    "Caption: ¿Cuál te llevas antes de que vuelva? Comenta.",
+    "Caption: Escríbenos por DM hoy.",
+    "Caption: Mario dice que no le digas a nadie 🤫",
+    "Caption: Ven al lote. aeofmiami.com",
+    "Caption: Comparte con quien está buscando carro."
    ]
   }
  }

@@ -978,6 +978,92 @@
     "es el video regalo de La Nostra para AE: más largo y más producido que los demás, con estilo documental y música emotiva (la pone Juan). Se publica el 30 o el 31 de diciembre.",
     "mezcla material de archivo de todos los rodajes del año con tomas nuevas: amanecer y atardecer en el lote y retratos del equipo. Pedir permiso a clientes y equipo para salir. Si Daniela no está hoy, el Plano 6 se graba otro día o va como texto en pantalla."
    ]
+  },
+  {
+   "cat": "ven",
+   "code": "V4",
+   "title": "La jefa no vino hoy",
+   "pilar": "Ventas (sketch con Mario, sin Daniela)",
+   "dur": "~35-40s",
+   "nuevo": true,
+   "ref": "Idea de Juan, basada en el meme de dealer “el jefe no está, todo en oferta”. Mario a cámara, en tono de complicidad.",
+   "planos": [
+    {
+     "desc": "Entrada del lote. Mario mira para los lados y le habla bajito a la cámara. Texto: “POV: la jefa no vino hoy”",
+     "lineas": [
+      "Mario: “La jefa no vino hoy...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata con una sonrisa de travieso",
+     "lineas": [
+      "Mario: “...y por eso hoy voy a dar descuentos.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Mario junto al carro 1. Texto: [Año · Marca · Modelo] · precio de antes tachado → precio nuevo en grande. Sonido de caja registradora",
+     "lineas": [
+      "Mario: “Este [modelo] está en $[PRECIO DE PÁGINA]... lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 2, mismo encuadre y mismo texto",
+     "lineas": [
+      "Mario: “Este otro está en $[PRECIO DE PÁGINA]... lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 3, mismo encuadre",
+     "lineas": [
+      "Mario: “Y este... de $[PRECIO DE PÁGINA] lo dejamos en $[PRECIO NUEVO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carros 4 y 5, más rápido: Mario solo señala y el texto hace el trabajo, al ritmo de la música",
+     "lineas": [
+      "Texto en pantalla: [Modelo] · $[ANTES] → $[NUEVO] (uno por carro)"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Remate: suena el teléfono de Mario. Close-up de la pantalla: “JEFA 📞”. Mario contesta, nervioso",
+     "lineas": [
+      "Mario: “¡Hola, jefa! No, no... aquí todo tranquilo.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Card final: “Precios válidos hasta [fecha] · aeofmiami.com”",
+     "lineas": [
+      "Mario (bajito, a cámara): “Escríbenos antes de que regrese la jefa.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "“La jefa no vino hoy...” / “...y por eso voy a dar descuentos.”",
+    "Texto: POV: el vendedor se quedó solo en el lote",
+    "★ No debería estar diciendo esto... / ...pero la jefa no vino hoy.",
+    "Cuando la jefa no está, los precios bajan.",
+    "★ Se supone que no vieras esto..."
+   ],
+   "ctas": [
+    "Escríbenos antes de que regrese la jefa.",
+    "Caption: Precios válidos hasta [fecha]. aeofmiami.com",
+    "Caption: Etiqueta a quien necesita carro antes de que vuelva la jefa 😂",
+    "Caption: Comenta cuál te llevas.",
+    "Caption: Shhh... no le digan a Daniela."
+   ],
+   "notes": [
+    "los carros y los precios salen de la página (Juan los pasa); en el guion quedan en gris para completar. Los descuentos tienen que ser reales y aprobados por Pablo (regla de AE: precio real, nada de urgencia inventada), con fecha de validez en pantalla. [CONFIRMAR descuentos y fecha]",
+    "edición: precio de antes tachado y el nuevo en grande, sonido de caja registradora en cada carro, cortes al beat. Se graba sin Daniela; si ella está, el remate alternativo es que llegue de sorpresa en vez de la llamada."
+   ],
+   "w": 4
   }
  ],
  "checklist": [],
