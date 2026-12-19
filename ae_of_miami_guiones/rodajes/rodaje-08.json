@@ -3,11 +3,11 @@
  "titulo": "Rodaje 8",
  "subtitulo": "Cierre de diciembre · 6 videos",
  "etiqueta_semana": "Orden",
- "lead": "Plan definitivo para cerrar diciembre. Del 1 al 3, Daniela a cámara: T4 “Querido Santa”, R1 “Gracias, 2026” y V2 “¿Cuánto es lo menos?”. Del 4 al 6, B-roll con la voz de Daniela en off, grabada aparte: B1, B2 y B3.",
+ "lead": "Plan definitivo para cerrar diciembre. Del 1 al 3, Daniela a cámara: T4 “Querido Santa”, R1 “Gracias, 2026” y E6 “3 mitos del salvage”. Del 4 al 6, B-roll con la voz de Daniela en off, grabada aparte: B1, B2 y B3.",
  "categorias": {
-  "edu": "B1 ¿Por qué un carro termina siendo salvage? (voz en off)",
+  "edu": "E6 3 mitos del salvage (solo Daniela) · B1 ¿Por qué un carro termina siendo salvage? (voz en off)",
   "ent": "T4 Querido Santa · R1 Gracias, 2026 (regalo)",
-  "ven": "V2 ¿Cuánto es lo menos? · B2 Carro de la semana · B3 ¿Para quién es cada carro? (voz en off)"
+  "ven": "B2 Carro de la semana · B3 ¿Para quién es cada carro? (voz en off)"
  },
  "guiones": [
   {
@@ -185,85 +185,81 @@
   },
   {
    "w": 3,
-   "cat": "ven",
-   "code": "V2",
-   "title": "¿Cuánto es lo menos?",
-   "pilar": "Ventas (sketch)",
-   "dur": "~45s",
-   "nuevo": false,
-   "ref": "Idea del manager de AE (video 5, grabado con una cabra en lugar de Daniela). POV del cliente, con acento venezolano.",
+   "cat": "edu",
+   "code": "E6",
+   "title": "3 mitos del salvage",
+   "pilar": "Educación (solo Daniela a cámara)",
+   "dur": "~30s",
+   "nuevo": true,
+   "ref": "Sin trend de referencia — idea propia. Solo Daniela hablando a cámara, caminando por el lote.",
    "planos": [
     {
-     "desc": "POV del cliente llegando al lote (voz en off). Daniela lo recibe",
+     "desc": "Daniela caminando por el lote hacia cámara, tono cómplice",
      "lineas": [
-      "Cliente: “Buenas tardes. ¿Ustedes son los que venden carros chocados?”",
-      "Daniela (irónica, señalando el lote lleno): “No, chamo, los tenemos de adorno.”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Daniela lo lleva hacia un carro",
-     "lineas": [
-      "Cliente: “Es que yo vine porque vi este en internet en $[PRECIO].”",
-      "Daniela: “Y en $[PRECIO] está. Aquí el precio que ves es el precio.” [CONFIRMAR]"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Caminando junto al carro",
-     "lineas": [
-      "Cliente: “Ajá, pero explícame qué es lo que ustedes hacen aquí, porque yo veo esos carros todos chocados...”",
-      "Daniela: “Mi pana, sí, son carros chocados. Los compramos, tú los ves y tú decides qué reparas.”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Frente al carro. Daniela abre la puerta y lo prende",
-     "lineas": [
-      "Cliente: “¿Y este prende?”",
-      "Daniela: “¿Cómo me vas a preguntar eso? Míralo por dentro.” [CONFIRMAR que prende]"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Interior: close-up del tablero",
-     "lineas": [
-      "Daniela: “[X] millas.” [CONFIRMAR]",
-      "Cliente: “Épale, verdad que está fino. Y las bolsas se ven bien y todo... pero, ¿cuánto es lo menos?”"
-     ],
-     "corte": true
-    },
-    {
-     "desc": "Daniela lo mira seria... y después se ríe y cambia",
-     "lineas": [
-      "“¿Lo menos? Lo menos es que te saque del lote, ¿oíste?... Mira, como eres pana... te lo dejo en el precio que está. Y si te gusta otro, me dices y lo vemos.”"
+      "“Hay tres cosas que la gente cree de los carros salvage...”"
      ],
      "corte": false
     },
     {
-     "desc": "Cierre: Daniela a cámara",
+     "desc": "Se detiene, a cámara",
      "lineas": [
-      "“Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.”"
+      "“...y ninguna es verdad.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Junto a un carro con golpe. Texto: “MITO 1”",
+     "lineas": [
+      "“Uno: ‘un salvage es chatarra’. No. Salvage quiere decir que al seguro le salía más caro arreglarlo que pagarlo. No que el carro no sirva.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Junto a otro carro. Texto: “MITO 2”",
+     "lineas": [
+      "“Dos: ‘todos están chocados’. Tampoco. Hay por choque, por agua, por granizo... y hasta carros robados que aparecieron después.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Caminando entre los carros. Texto: “MITO 3”",
+     "lineas": [
+      "“Tres: ‘eso es solo para mecánicos o dealers’. Para nada. Cualquiera puede venir a verlos. Y si no sabes de mecánica, te traes a tu mecánico.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vuelve a Daniela, plano medio",
+     "lineas": [
+      "“Lo importante es saber qué tiene cada carro antes de comprar. Y eso aquí te lo decimos.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“¿Qué otro mito has escuchado? Déjamelo en los comentarios.”"
      ],
      "corte": false
     }
    ],
    "hooks": [
-    "“¿Ustedes son los que venden carros chocados?” / “No, chamo, los tenemos de adorno.”",
-    "Texto: POV: el cliente venezolano negociando",
-    "Texto: La pregunta que más escuchamos: ¿cuánto es lo menos?",
-    "★ Tengo una pregunta... / ...¿cuánto es lo menos?",
-    "Texto: Cuando el cliente te pregunta si el carro prende..."
+    "Hay tres cosas que la gente cree de los carros salvage... / ...y ninguna es verdad.",
+    "★ Apuesto a que no sabías esto... / ...de los carros salvage.",
+    "3 mitos del salvage que te están costando oportunidades.",
+    "★ La mayoría va a ignorar esto... / ...y por eso le tiene miedo al salvage.",
+    "¿Salvage es chatarra? Vamos a ver."
    ],
    "ctas": [
-    "Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.",
-    "Caption: Pregunta cuánto es lo menos... por DM 😏",
-    "Caption: Ven a verlo y lo prendes tú mismo.",
-    "Caption: Etiqueta al pana que siempre pregunta “¿cuánto es lo menos?”",
-    "Caption: Este y otros en aeofmiami.com."
+    "¿Qué otro mito has escuchado? Déjamelo en los comentarios.",
+    "Guárdalo y mándaselo a quien le tiene miedo al salvage.",
+    "Ven al lote y míralos tú mismo.",
+    "Escríbenos y te decimos qué tiene cada carro.",
+    "Mira el inventario en aeofmiami.com."
    ],
    "notes": [
-    "en vez de “el precio de internet es mentira” (idea del manager), Daniela dice “en ese precio está”: regla de AE de precio real. Sin groserías y sin lo del dealer fee: el chiste es que no hay descuento. Precio, millas, que prende y airbags: del carro real, confirmados hoy. El cliente va en off, con acento venezolano."
+    "solo Daniela, una locación (el lote), caminando con gimbal. No hay ningún dato que confirmar. Si se lo aprende, sale en una toma larga; si no, por bloques: cada mito es un corte.",
+    "no prometer nada sobre reparación ni registro: es información general sobre qué significa salvage."
    ]
   },
   {
@@ -585,20 +581,20 @@
     "Ven al lote."
    ]
   },
-  "V2": {
+  "E6": {
    "hooks": [
-    "La pregunta que más escuchamos en el lote...",
-    "Texto: Cuando el cliente es venezolano y quiere negociar",
-    "“¿Y este prende?” / “¿Cómo me vas a preguntar eso?”",
-    "Texto: POV: llegaste al lote a regatear",
-    "★ No vas a creer lo que me preguntó este cliente..."
+    "Salvage no es lo que tú crees.",
+    "Lo que nadie te explica del salvage.",
+    "Tres mentiras sobre los carros salvage.",
+    "¿Le tienes miedo al salvage? Mira esto.",
+    "Mito o verdad: carros salvage."
    ],
    "ctas": [
-    "Caption: ¿Tú también preguntas cuánto es lo menos? 😂",
-    "Caption: El precio que ves es el precio. aeofmiami.com",
-    "Caption: Ven a prenderlo tú mismo.",
-    "Caption: Etiqueta al que siempre regatea.",
-    "Caption: Escríbenos por DM el carro que te gustó."
+    "Comenta “mito” o “verdad”.",
+    "Mándaselo a quien está buscando carro.",
+    "Pregúntanos por DM lo que quieras.",
+    "Ven a verlos en persona.",
+    "Síguenos para la parte 2."
    ]
   }
  }
