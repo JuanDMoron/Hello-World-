@@ -1,0 +1,601 @@
+{
+ "mes": "Rodaje 8",
+ "titulo": "Rodaje 8",
+ "subtitulo": "Cierre de diciembre · 6 videos",
+ "etiqueta_semana": "Orden",
+ "lead": "Plan definitivo para cerrar diciembre. Del 1 al 3, Daniela a cámara: T4 “Querido Santa”, R1 “Gracias, 2026” y T3 “La mejor venta de mi vida”. Del 4 al 6, B-roll con la voz de Daniela en off, grabada aparte: B1, B2 y B3.",
+ "categorias": {
+  "edu": "B1 ¿Por qué un carro termina siendo salvage? (voz en off)",
+  "ent": "T4 Querido Santa · R1 Gracias, 2026 (regalo) · T3 La mejor venta de mi vida",
+  "ven": "B2 Carro de la semana · B3 ¿Para quién es cada carro? (voz en off)"
+ },
+ "guiones": [
+  {
+   "cat": "ent",
+   "code": "T4",
+   "title": "Querido Santa",
+   "pilar": "Entretenimiento (navideño) / Ventas",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Formato navideño de “carta a Santa”: la persona lee su lista a cámara. Sin link de referencia.",
+   "planos": [
+    {
+     "desc": "Daniela con gorro de Santa, sentada junto a un carro del lote, con una carta y un bolígrafo, a cámara",
+     "lineas": [
+      "“Querido Santa: este año me porté bien...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata, mirada cómplice",
+     "lineas": [
+      "“...bueno, casi. Así que te dejo mi lista.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Se para junto al carro 1. Texto: [Modelo · Año]",
+     "lineas": [
+      "“Primero, esta [modelo]. Con golpe y todo, me encanta.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 2. Texto: [Modelo · Año]",
+     "lineas": [
+      "“Después, este [modelo]... para mi mamá.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 3. Texto: [Modelo · Año]. Se ríe",
+     "lineas": [
+      "“Y este... también para mí.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vuelve a Daniela, dobla la carta",
+     "lineas": [
+      "“Y si no me los traes... me los compro yo aquí en AE.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“¿Qué carro le pedirías tú a Santa? Déjalo en los comentarios.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Querido Santa: este año me porté bien... / ...bueno, casi.",
+    "Mi carta a Santa, edición AE.",
+    "★ Casi no publico esto... / ...mi carta a Santa.",
+    "Lo que le pedí a Santa este año (está en el lote).",
+    "Si Santa comprara en AE..."
+   ],
+   "ctas": [
+    "¿Qué carro le pedirías tú a Santa? Déjalo en los comentarios.",
+    "Etiqueta a quien te tiene que regalar un carro 🎄",
+    "Ven a escoger tu regalo al lote.",
+    "Escríbenos el carro de tu lista.",
+    "Todos están en aeofmiami.com."
+   ],
+   "notes": [
+    "video de temporada: publicarlo antes del 25. Una sola locación y Daniela a cámara. Vestuario: gorro de Santa (o un suéter navideño como el de la cabra del manager).",
+    "carros reales del lote con modelo y año en pantalla. Sin precio, para no tener que confirmarlo; si se confirma ese día, se puede agregar."
+   ],
+   "w": 1
+  },
+  {
+   "w": 2,
+   "cat": "ent",
+   "code": "R1",
+   "title": "Gracias, 2026",
+   "pilar": "Marca / fin de año (video regalo, más largo)",
+   "dur": "~60-75s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia. Recap del año con estilo documental: material de archivo de todos los rodajes + tomas nuevas del lote y del equipo.",
+   "planos": [
+    {
+     "desc": "Amanecer en el lote: el portón se abre, plano lento y cinematográfico. Texto: “2026”",
+     "lineas": [
+      "VO de Daniela: “Este año pasó de todo en este lote...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Montaje rápido de archivo: grúas bajando carros, golpes, carros saliendo del lote",
+     "lineas": [
+      "VO: “...carros que llegaron en grúa... y carros que se fueron manejando.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Archivo: entregas de llaves y clientes sonriendo (solo con permiso)",
+     "lineas": [
+      "VO: “Gente que llegó buscando un carro... y se fue con un negocio.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Retratos cortos del equipo mirando a cámara: taller, oficina, ventas, uno por uno",
+     "lineas": [
+      "VO: “Y nada de esto pasa sin el equipo que está aquí todos los días.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Bloopers: 3 o 4 tomas falsas de Daniela de los reels del año",
+     "lineas": [
+      "Texto en pantalla: “...y sin las tomas que nunca vieron 😂”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Atardecer en el lote. Daniela a cámara, tono cálido",
+     "lineas": [
+      "“A todos los que nos escribieron, nos visitaron o nos compraron un carro este año: gracias.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pablo y el equipo junto al letrero de AE, saludando",
+     "lineas": [
+      "Todos: “¡Feliz año de parte de AE of Miami!” [CONFIRMAR quiénes salen]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carros nuevos entrando al lote. Texto: “2027”",
+     "lineas": [
+      "VO: “Y en 2027 vienen más carros, más oportunidades... y más videos.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Card final: “Feliz año nuevo · aeofmiami.com”",
+     "lineas": [
+      "VO: “Feliz año nuevo.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Así fue nuestro 2026.",
+    "★ Casi no publico esto... / ...las tomas que nunca vieron.",
+    "Un año en AE of Miami, en un minuto.",
+    "Lo que pasó en este lote en 2026.",
+    "Gracias, 2026."
+   ],
+   "ctas": [
+    "Feliz año nuevo de parte de todo AE of Miami.",
+    "Etiqueta a alguien que compró aquí este año.",
+    "¿Qué video nuestro fue tu favorito? Comenta.",
+    "Nos vemos en 2027. aeofmiami.com",
+    "Síguenos: en 2027 viene más."
+   ],
+   "notes": [
+    "es el video regalo de La Nostra para AE: más largo y más producido que los demás, con estilo documental y música emotiva (la pone Juan). Se publica el 30 o el 31 de diciembre.",
+    "mezcla material de archivo de todos los rodajes del año con tomas nuevas: amanecer y atardecer en el lote y retratos del equipo. Pedir permiso a clientes y equipo para salir. Si Daniela no está hoy, el Plano 6 se graba otro día o va como texto en pantalla."
+   ],
+   "estado": "REGALO DE LA NOSTRA — FIN DE AÑO"
+  },
+  {
+   "w": 3,
+   "cat": "ent",
+   "code": "T3",
+   "title": "La mejor venta de mi vida",
+   "pilar": "Entretenimiento (sketch)",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 1, grabado con una cabra en lugar de Daniela).",
+   "planos": [
+    {
+     "desc": "Puerta de la oficina de AE. Daniela despide a un cliente que sale (solo se ve de espaldas), sonrisa de vendedora",
+     "lineas": [
+      "“¡Gracias! ¡Que tengas un buen día!”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Se cierra la puerta. Daniela cambia la cara, mira a cámara y arranca a caminar por el taller (la cámara la sigue). Tono de confesión",
+     "lineas": [
+      "“No le mostré todos los detalles del carro... no le coticé partes, ni le di estimados de reparación...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pasando por el lote",
+     "lineas": [
+      "“...no le hice ningún descuento... le cobré taxes, dealer fee, title fee y cualquier otro fee que se me ocurrió...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al letrero de AE",
+     "lineas": [
+      "“...pagó cash, y le dije que tiene que esperar 30 días para el carro y el título.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Se sienta en su escritorio, satisfecha, a cámara",
+     "lineas": [
+      "“Vamos a ver si les gusta que les hagan lo mismo que ellos nos hacen a nosotros.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Agarra el teléfono, emocionada",
+     "lineas": [
+      "“¿Aló? ¡No me lo vas a creer... la mejor venta de mi vida!”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Remate: close-up de la tarjeta del cliente en la mano de Daniela. Texto: “Era un dealer 😏”. Card final",
+     "lineas": [
+      "“¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Texto: Cuando un dealer viene a comprarnos...",
+    "Texto: POV: por fin le vendimos a un dealer",
+    "Texto: Le hice a un dealer lo mismo que nos hacen a nosotros",
+    "★ No debería estar diciendo esto...",
+    "Texto: La venta más satisfactoria del año"
+   ],
+   "ctas": [
+    "Card: ¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com",
+    "Caption: Si no eres dealer, te tratamos bien 😂",
+    "Caption: Etiqueta al dealer que necesita ver esto.",
+    "Caption: Aquí te enseñamos el carro completo antes de pagar.",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos."
+   ],
+   "notes": [
+    "leí la idea así: el cliente era un dealer y Daniela le “devuelve” lo que los dealers y subastas le hacen a AE. El remate de la tarjeta lo propongo yo (en el video sale una licencia). Si la idea del manager era otra, se ajusta el final. No mostrar datos reales de nadie: usar una tarjeta de utilería.",
+    "riesgo de marca: Daniela dice todo lo contrario de lo que AE hace. El texto “Era un dealer” y el card final tienen que verse claros para que nadie lo tome en serio. Se quitaron las groserías del audio. Confirmar con Pablo antes de grabar."
+   ]
+  },
+  {
+   "w": 4,
+   "cat": "edu",
+   "code": "B1",
+   "title": "¿Por qué un carro termina siendo salvage?",
+   "pilar": "Educación (B-roll + voz en off)",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia. B-roll + voz en off de Daniela, grabada aparte.",
+   "planos": [
+    {
+     "desc": "B-roll: la cámara camina por una fila de carros chocados del lote. Texto: “¿Por qué es salvage?”",
+     "lineas": [
+      "VO: “¿Alguna vez te has preguntado por qué un carro termina siendo salvage?...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Close-up de un golpe fuerte",
+     "lineas": [
+      "VO: “...no siempre es porque está destruido.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "B-roll: carro con daño frontal, plano lento",
+     "lineas": [
+      "VO: “Pasa cuando el seguro calcula que arreglarlo le sale más caro que pagarle el carro al dueño.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Stock: lluvia fuerte o calle inundada → B-roll de un carro del lote con marcas de agua (si hay)",
+     "lineas": [
+      "VO: “Puede ser por un choque, por agua, por granizo...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "B-roll: la grúa bajando un carro",
+     "lineas": [
+      "VO: “...o hasta un carro robado que apareció después.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "B-roll: el taller trabajando",
+     "lineas": [
+      "VO: “Por eso hay salvage con golpes fuertes... y otros con daños que casi no se ven.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "B-roll: el lote completo y el letrero de AE",
+     "lineas": [
+      "VO: “Aquí te decimos qué tiene cada uno, para que decidas tú.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Card final",
+     "lineas": [
+      "VO: “Mira el inventario en aeofmiami.com.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "¿Alguna vez te has preguntado por qué un carro termina siendo salvage?... / ...no siempre es porque está destruido.",
+    "★ Apuesto a que no sabías esto... / ...por qué un carro termina siendo salvage.",
+    "No todos los salvage están destruidos.",
+    "Choque, agua o granizo: así nace un salvage.",
+    "★ La mayoría va a ignorar esto... / ...y por eso le tiene miedo al salvage."
+   ],
+   "ctas": [
+    "Mira el inventario en aeofmiami.com.",
+    "Guárdalo y mándaselo a quien le tiene miedo al salvage.",
+    "¿Qué otra duda tienes? Comenta.",
+    "Escríbenos y te decimos qué tiene cada carro.",
+    "Ven a verlos en persona."
+   ],
+   "notes": [
+    "el stock se usa solo para contexto general (lluvia, granizo, calle inundada). Los carros que se ven como inventario tienen que ser reales del lote. No decir el porcentaje exacto que usa el seguro."
+   ]
+  },
+  {
+   "w": 5,
+   "cat": "ven",
+   "code": "B2",
+   "title": "Carro de la semana",
+   "pilar": "Ventas (B-roll + voz en off, puede ser serie)",
+   "dur": "~25s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia. B-roll + voz en off de Daniela, grabada aparte.",
+   "planos": [
+    {
+     "desc": "B-roll: plano abierto lento del carro, gimbal girando alrededor. Texto: “CARRO DE LA SEMANA”",
+     "lineas": [
+      "VO: “Este es el carro de la semana...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Close-up del emblema y las luces",
+     "lineas": [
+      "VO: “...y te lo enseño completo, con golpe y todo.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Close-up del daño principal",
+     "lineas": [
+      "VO: “Aquí está el daño: [describir SOLO lo que se ve].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Interior: asientos, tablero con las millas",
+     "lineas": [
+      "VO: “Por dentro, así está: [describir]. [X] millas.” [CONFIRMAR]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Plano abierto + texto en pantalla: [Año / Marca / Modelo] · Título [CONFIRMAR] · $[PRECIO]",
+     "lineas": [
+      "VO: “[Modelo] [año], título [CONFIRMAR], en $[PRECIO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Plano final: el carro con el letrero de AE detrás",
+     "lineas": [
+      "VO: “Si te gusta, escríbenos o ven a verlo.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Este es el carro de la semana... / ...y te lo enseño completo, con golpe y todo.",
+    "★ Se supone que no vieras esto... / ...pero aquí está el golpe.",
+    "Carro de la semana: [modelo].",
+    "Te lo enseño con golpe y todo.",
+    "★ No vas a creer lo que llegó esta semana..."
+   ],
+   "ctas": [
+    "Si te gusta, escríbenos o ven a verlo.",
+    "Pídenos más fotos por DM.",
+    "Este y más en aeofmiami.com.",
+    "Comenta si lo quieres ver de cerca.",
+    "Ven a verlo con tu mecánico."
+   ],
+   "notes": [
+    "todo es B-roll del carro real: planos lentos con gimbal, mejor con luz de tarde. Precio, título y millas confirmados el día de grabación. Se puede volver una serie semanal.",
+    "si Daniela no puede grabar la voz, funciona igual con las mismas frases como texto en pantalla."
+   ]
+  },
+  {
+   "w": 6,
+   "cat": "ven",
+   "code": "B3",
+   "title": "¿Para quién es cada carro?",
+   "pilar": "Ventas (B-roll + voz en off)",
+   "dur": "~25s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia. B-roll + voz en off de Daniela, grabada aparte.",
+   "planos": [
+    {
+     "desc": "B-roll: el lote completo, drone o plano abierto",
+     "lineas": [
+      "VO: “Cada carro de este lote tiene su dueño...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "La cámara avanza entre los carros",
+     "lineas": [
+      "VO: “...y te digo cuál es el tuyo.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pickup, 2 segundos. Texto: [Modelo · Año]",
+     "lineas": [
+      "VO: “Esta pickup: para el que trabaja.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Sedán económico. Texto: [Modelo · Año]",
+     "lineas": [
+      "VO: “Este sedán: para tu primer carro.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "SUV. Texto: [Modelo · Año]",
+     "lineas": [
+      "VO: “Esta SUV: para la familia.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro con golpe fuerte. Texto: [Modelo · Año]",
+     "lineas": [
+      "VO: “Y este: para el que repara y revende.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Plano del letrero de AE. Card final",
+     "lineas": [
+      "VO: “¿Cuál eres tú? Todos están en aeofmiami.com.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Cada carro de este lote tiene su dueño... / ...y te digo cuál es el tuyo.",
+    "★ Tengo una pregunta... / ...¿cuál de estos es para ti?",
+    "Dime para qué lo quieres y te digo cuál llevarte.",
+    "Un carro para cada quien.",
+    "¿Trabajo, familia o negocio? Mira."
+   ],
+   "ctas": [
+    "¿Cuál eres tú? Todos están en aeofmiami.com.",
+    "Comenta: ¿trabajo, familia o negocio?",
+    "Etiqueta a quien necesita la pickup.",
+    "Escríbenos y te ayudamos a escoger.",
+    "Ven a verlos al lote."
+   ],
+   "notes": [
+    "cortes de 2 segundos por carro, al ritmo de la música. Carros reales del lote con modelo y año; sin precio, o con precio confirmado ese día. Si Daniela no puede grabar la voz, las mismas frases van como texto en pantalla."
+   ]
+  }
+ ],
+ "checklist": [],
+ "grabacion": {},
+ "banco": {
+  "T4": {
+   "hooks": [
+    "Santa, este año quiero carro.",
+    "Mi lista de Navidad está en el lote.",
+    "Querido Santa, edición carros chocados.",
+    "★ No vas a creer lo que le pedí a Santa...",
+    "Lo que va en mi carta este año."
+   ],
+   "ctas": [
+    "Etiqueta a tu Santa 🎅",
+    "Comenta tu regalo soñado.",
+    "Escríbenos el carro de tu lista.",
+    "Ven a verlos antes de Navidad.",
+    "aeofmiami.com 🎄"
+   ]
+  },
+  "R1": {
+   "hooks": [
+    "Un año, un lote, un equipo.",
+    "De la grúa a las llaves: nuestro 2026.",
+    "Gracias por un año increíble.",
+    "Lo mejor de 2026 en AE.",
+    "El año en que todo cambió en el lote."
+   ],
+   "ctas": [
+    "Caption: Gracias por estar este año. Nos vemos en 2027.",
+    "Caption: Comenta tu momento favorito.",
+    "Caption: Etiqueta a alguien del equipo.",
+    "Caption: Feliz año nuevo 🥂 aeofmiami.com",
+    "Caption: Lo que viene en 2027 va a estar mejor."
+   ]
+  },
+  "T3": {
+   "hooks": [
+    "Texto: Hoy le vendí a un dealer...",
+    "Texto: Le di de su propia medicina 😏",
+    "Texto: Cuando el cliente es un dealer",
+    "Texto: Lo que hacen los dealers... pero al revés",
+    "Texto: La venta que esperé todo el año"
+   ],
+   "ctas": [
+    "Caption: Tranquilo, a ti te enseñamos todo 😂",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos.",
+    "Caption: Etiqueta a tu amigo dealer.",
+    "Caption: Aquí ves el carro completo antes de pagar.",
+    "Caption: aeofmiami.com"
+   ]
+  },
+  "B1": {
+   "hooks": [
+    "Salvage no significa chatarra.",
+    "Así termina un carro siendo salvage.",
+    "Lo que el seguro decide por ti.",
+    "★ Nadie te dice esto... / ...de dónde sale un salvage.",
+    "Choque, agua, granizo... o robo."
+   ],
+   "ctas": [
+    "Comenta qué otra palabra no entiendes.",
+    "Mándaselo a quien está buscando carro.",
+    "Pregúntanos por DM qué tiene cada carro.",
+    "Ven al lote y míralos tú mismo.",
+    "Síguenos para más."
+   ]
+  },
+  "B2": {
+   "hooks": [
+    "El carro de esta semana es este.",
+    "Golpe, precio y millas: todo de una.",
+    "Carro de la semana, sin filtro.",
+    "¿Lo comprarías?",
+    "Míralo completo antes de preguntar."
+   ],
+   "ctas": [
+    "¿Lo comprarías? Comenta sí o no.",
+    "Escríbenos y te mandamos más video.",
+    "Síguenos: cada semana uno nuevo.",
+    "Ven a prenderlo tú mismo.",
+    "aeofmiami.com"
+   ]
+  },
+  "B3": {
+   "hooks": [
+    "¿Qué carro va contigo?",
+    "El carro perfecto según para qué lo quieras.",
+    "Uno para trabajar, uno para la familia...",
+    "No todos buscan lo mismo.",
+    "Te ayudo a escoger en 20 segundos."
+   ],
+   "ctas": [
+    "Etiqueta a alguien y dile cuál es el suyo.",
+    "Comenta el que te llevarías.",
+    "Escríbenos para qué lo necesitas.",
+    "Mira más opciones en aeofmiami.com.",
+    "Ven al lote."
+   ]
+  }
+ }
+}
