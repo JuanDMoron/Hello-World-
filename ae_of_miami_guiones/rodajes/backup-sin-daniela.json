@@ -3,11 +3,11 @@
  "titulo": "Backup",
  "subtitulo": "Sin Daniela a cámara",
  "etiqueta_semana": "Orden",
- "lead": "Guiones de backup por si Daniela no puede ir hoy al rodaje: se graban con B-roll del dealer (y stock solo de contexto) y ella pone la voz después. Daniela graba la voz aparte con el celular, en un cuarto sin eco. Si no puede grabarla, los textos en pantalla cuentan la historia.",
+ "lead": "Guiones de backup por si Daniela no puede ir hoy al rodaje. B1 y B2 llevan su voz en off (la graba aparte, con el celular, en un cuarto sin eco). B3 y B4 son puro B-roll con texto en pantalla, sin voz. El stock se usa solo de contexto.",
  "categorias": {
-  "edu": "B1 ¿Por qué un carro termina siendo salvage?",
-  "ent": "B4 Así suena AE",
-  "ven": "B2 Carro de la semana · B3 ¿Para quién es cada carro?"
+  "edu": "B1 ¿Por qué un carro termina siendo salvage? (voz en off)",
+  "ent": "B4 Así suena AE (sin voz)",
+  "ven": "B2 Carro de la semana (voz en off) · B3 ¿Para quién es cada carro? (sin voz)"
  },
  "guiones": [
   {
@@ -18,7 +18,7 @@
    "pilar": "Educación (B-roll + voz en off)",
    "dur": "~30s",
    "nuevo": true,
-   "ref": "Sin trend de referencia — idea propia. Versión sin Daniela a cámara: B-roll + voz en off.",
+   "ref": "Sin trend de referencia — idea propia. B-roll + voz en off de Daniela, grabada aparte.",
    "planos": [
     {
      "desc": "B-roll: la cámara camina por una fila de carros chocados del lote. Texto: “¿Por qué es salvage?”",
@@ -103,7 +103,7 @@
    "pilar": "Ventas (B-roll + voz en off, puede ser serie)",
    "dur": "~25s",
    "nuevo": true,
-   "ref": "Sin trend de referencia — idea propia. Versión sin Daniela a cámara: B-roll + voz en off.",
+   "ref": "Sin trend de referencia — idea propia. B-roll + voz en off de Daniela, grabada aparte.",
    "planos": [
     {
      "desc": "B-roll: plano abierto lento del carro, gimbal girando alrededor. Texto: “CARRO DE LA SEMANA”",
@@ -163,7 +163,8 @@
     "Ven a verlo con tu mecánico."
    ],
    "notes": [
-    "todo es B-roll del carro real: planos lentos con gimbal, mejor con luz de tarde. Precio, título y millas confirmados el día de grabación. Se puede volver una serie semanal."
+    "todo es B-roll del carro real: planos lentos con gimbal, mejor con luz de tarde. Precio, título y millas confirmados el día de grabación. Se puede volver una serie semanal.",
+    "si Daniela no puede grabar la voz, funciona igual con las mismas frases como texto en pantalla."
    ]
   },
   {
@@ -171,57 +172,57 @@
    "cat": "ven",
    "code": "B3",
    "title": "¿Para quién es cada carro?",
-   "pilar": "Ventas (B-roll + voz en off)",
+   "pilar": "Ventas (puro B-roll + texto en pantalla, sin voz)",
    "dur": "~25s",
    "nuevo": true,
-   "ref": "Sin trend de referencia — idea propia. Versión sin Daniela a cámara: B-roll + voz en off.",
+   "ref": "Sin trend de referencia — idea propia. Puro B-roll con texto en pantalla y música, sin voz.",
    "planos": [
     {
      "desc": "B-roll: el lote completo, drone o plano abierto",
      "lineas": [
-      "VO: “Cada carro de este lote tiene su dueño...”"
+      "Texto en pantalla: “Cada carro de este lote tiene su dueño...”"
      ],
      "corte": false
     },
     {
      "desc": "La cámara avanza entre los carros",
      "lineas": [
-      "VO: “...y te digo cuál es el tuyo.”"
+      "Texto en pantalla: “...y te digo cuál es el tuyo.”"
      ],
      "corte": true
     },
     {
      "desc": "Pickup, 2 segundos. Texto: [Modelo · Año]",
      "lineas": [
-      "VO: “Esta pickup: para el que trabaja.”"
+      "Texto en pantalla: “Esta pickup: para el que trabaja.”"
      ],
      "corte": true
     },
     {
      "desc": "Sedán económico. Texto: [Modelo · Año]",
      "lineas": [
-      "VO: “Este sedán: para tu primer carro.”"
+      "Texto en pantalla: “Este sedán: para tu primer carro.”"
      ],
      "corte": true
     },
     {
      "desc": "SUV. Texto: [Modelo · Año]",
      "lineas": [
-      "VO: “Esta SUV: para la familia.”"
+      "Texto en pantalla: “Esta SUV: para la familia.”"
      ],
      "corte": true
     },
     {
      "desc": "Carro con golpe fuerte. Texto: [Modelo · Año]",
      "lineas": [
-      "VO: “Y este: para el que repara y revende.”"
+      "Texto en pantalla: “Y este: para el que repara y revende.”"
      ],
      "corte": true
     },
     {
      "desc": "Plano del letrero de AE. Card final",
      "lineas": [
-      "VO: “¿Cuál eres tú? Todos están en aeofmiami.com.”"
+      "Texto en pantalla: “¿Cuál eres tú? Todos están en aeofmiami.com.”"
      ],
      "corte": false
     }
@@ -241,7 +242,7 @@
     "Ven a verlos al lote."
    ],
    "notes": [
-    "cortes de 2 segundos por carro, al ritmo de la música. Carros reales del lote con modelo y año; sin precio, o con precio confirmado ese día. Es otra versión de la idea de T2 de noviembre, pero sin actores ni disfraces."
+    "sin voz: los textos en pantalla cuentan todo y los cortes van al ritmo de la música (2 segundos por carro). Carros reales del lote con modelo y año; sin precio, o con precio confirmado ese día. Es otra versión de la idea de T2 de noviembre, pero sin actores ni disfraces."
    ]
   },
   {
@@ -249,15 +250,15 @@
    "cat": "ent",
    "code": "B4",
    "title": "Así suena AE",
-   "pilar": "Entretenimiento (ASMR del lote)",
+   "pilar": "Entretenimiento (ASMR del lote, sin voz)",
    "dur": "~20s",
    "nuevo": true,
-   "ref": "Formato ASMR: sonidos reales en primer plano y casi nada de voz. Sin Daniela a cámara.",
+   "ref": "Formato ASMR: sonidos reales en primer plano y texto en pantalla. Sin voz y sin nadie a cámara.",
    "planos": [
     {
      "desc": "Texto: “Así suena un día en AE 🔊”. El portón del lote abriéndose (sonido real)",
      "lineas": [
-      "VO: “Sube el volumen...”"
+      "Texto en pantalla: “Sube el volumen 🔊”"
      ],
      "corte": false
     },
@@ -306,7 +307,7 @@
     {
      "desc": "Plano final del lote. Card",
      "lineas": [
-      "VO: “Así suena AE of Miami. ¿Cuál fue tu favorito?”"
+      "Texto en pantalla: “Así suena AE of Miami. ¿Cuál fue tu favorito?” · aeofmiami.com"
      ],
      "corte": false
     }
@@ -326,7 +327,7 @@
     "Caption: aeofmiami.com"
    ],
    "notes": [
-    "lo importante es el audio: grabar cada sonido con el micrófono cerca (lavalier o shotgun). Sin música o con música muy baja. La voz solo va al inicio y al final."
+    "lo importante es el audio: grabar cada sonido con el micrófono cerca (lavalier o shotgun). Sin voz y sin música, o con música muy baja: los textos en pantalla abren y cierran el video."
    ]
   }
  ],
