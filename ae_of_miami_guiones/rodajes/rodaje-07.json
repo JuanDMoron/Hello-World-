@@ -1,0 +1,497 @@
+{
+ "mes": "Rodaje 7",
+ "titulo": "Rodaje 7",
+ "subtitulo": "5 guiones",
+ "etiqueta_semana": "Orden",
+ "lead": "Guiones de diciembre que faltan por grabar: los 4 del rodaje del domingo y “La mejor venta de mi vida”, que quedó pendiente. El orden de las páginas es el orden sugerido: primero la oficina, después el lote.",
+ "categorias": {
+  "edu": "E3 ¿Cuánto tarda el título?",
+  "ent": "T3 La mejor venta de mi vida · T4 Querido Santa",
+  "ven": "V3 Oportunidad de inversión · V2 ¿Cuánto es lo menos?"
+ },
+ "guiones": [
+  {
+   "w": 1,
+   "cat": "edu",
+   "code": "E3",
+   "title": "¿Cuánto tarda el título?",
+   "pilar": "Educación",
+   "dur": "~25-30s",
+   "nuevo": false,
+   "ref": "Sin trend de referencia — idea propia.",
+   "planos": [
+    {
+     "desc": "Daniela con un sobre de título en la mano, a cámara",
+     "lineas": [
+      "“Pagaste tu carro... ¿y el título cuándo?...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata",
+     "lineas": [
+      "“...te explico cómo funciona aquí.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Oficina, papeles sobre el escritorio",
+     "lineas": [
+      "“Cuando compras aquí, el título [CONFIRMAR: se entrega el mismo día / tarda X días], porque [CONFIRMAR la razón: viene de la subasta, trámite del estado].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Detalle: un mapa o el título de otro estado",
+     "lineas": [
+      "“Si el carro va para otro estado o para exportar, [CONFIRMAR qué cambia].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vuelve a Daniela, plano medio",
+     "lineas": [
+      "“Antes de que pagues, te decimos cuándo lo vas a tener.” [CONFIRMAR]"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“Pregúntanos por el carro que te interesa y te decimos cuándo estaría listo su título.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Pagaste tu carro... / ...¿y el título cuándo?",
+    "★ La mayoría va a ignorar esto... / ...hasta que necesita el título.",
+    "★ Apuesto a que no sabías esto... / ...del título de un carro salvage.",
+    "La pregunta que nadie hace antes de pagar.",
+    "Sin título no hay carro. Te explico."
+   ],
+   "ctas": [
+    "Pregúntanos por el carro que te interesa y te decimos cuándo estaría listo su título.",
+    "Guárdalo para cuando vayas a comprar.",
+    "¿Te tocó esperar un título una eternidad? Cuéntanos.",
+    "Escríbenos por DM y te explicamos el proceso.",
+    "Mira el inventario en aeofmiami.com."
+   ],
+   "notes": [
+    "casi todo este guion depende de lo que confirme Pablo. Si no hay una respuesta clara sobre los tiempos del título, no se graba.",
+    "conviene publicarlo cerca de T3 (“tienes que esperar 30 días para el título”): así queda claro que AE sí explica los tiempos."
+   ]
+  },
+  {
+   "w": 2,
+   "cat": "ent",
+   "code": "T3",
+   "title": "La mejor venta de mi vida",
+   "pilar": "Entretenimiento (sketch)",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 1, grabado con una cabra en lugar de Daniela).",
+   "planos": [
+    {
+     "desc": "Puerta de la oficina de AE. Daniela despide a un cliente que sale (solo se ve de espaldas), sonrisa de vendedora",
+     "lineas": [
+      "“¡Gracias! ¡Que tengas un buen día!”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Se cierra la puerta. Daniela cambia la cara, mira a cámara y arranca a caminar por el taller (la cámara la sigue). Tono de confesión",
+     "lineas": [
+      "“No le mostré todos los detalles del carro... no le coticé partes, ni le di estimados de reparación...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pasando por el lote",
+     "lineas": [
+      "“...no le hice ningún descuento... le cobré taxes, dealer fee, title fee y cualquier otro fee que se me ocurrió...”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al letrero de AE",
+     "lineas": [
+      "“...pagó cash, y le dije que tiene que esperar 30 días para el carro y el título.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Se sienta en su escritorio, satisfecha, a cámara",
+     "lineas": [
+      "“Vamos a ver si les gusta que les hagan lo mismo que ellos nos hacen a nosotros.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Agarra el teléfono, emocionada",
+     "lineas": [
+      "“¿Aló? ¡No me lo vas a creer... la mejor venta de mi vida!”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Remate: close-up de la tarjeta del cliente en la mano de Daniela. Texto: “Era un dealer 😏”. Card final",
+     "lineas": [
+      "“¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Texto: Cuando un dealer viene a comprarnos...",
+    "Texto: POV: por fin le vendimos a un dealer",
+    "Texto: Le hice a un dealer lo mismo que nos hacen a nosotros",
+    "★ No debería estar diciendo esto...",
+    "Texto: La venta más satisfactoria del año"
+   ],
+   "ctas": [
+    "Card: ¿No eres dealer? Tranquilo: a ti te enseñamos todo. aeofmiami.com",
+    "Caption: Si no eres dealer, te tratamos bien 😂",
+    "Caption: Etiqueta al dealer que necesita ver esto.",
+    "Caption: Aquí te enseñamos el carro completo antes de pagar.",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos."
+   ],
+   "notes": [
+    "leí la idea así: el cliente era un dealer y Daniela le “devuelve” lo que los dealers y subastas le hacen a AE. El remate de la tarjeta lo propongo yo (en el video sale una licencia). Si la idea del manager era otra, se ajusta el final. No mostrar datos reales de nadie: usar una tarjeta de utilería.",
+    "riesgo de marca: Daniela dice todo lo contrario de lo que AE hace. El texto “Era un dealer” y el card final tienen que verse claros para que nadie lo tome en serio. Se quitaron las groserías del audio. Confirmar con Pablo antes de grabar."
+   ]
+  },
+  {
+   "w": 3,
+   "cat": "ven",
+   "code": "V3",
+   "title": "Oportunidad de inversión",
+   "pilar": "Ventas (puede ser serie fija)",
+   "dur": "~40s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 2, grabado con una cabra en lugar de Daniela).",
+   "planos": [
+    {
+     "desc": "Daniela en su escritorio, con la ficha del carro abierta en aeofmiami.com, a cámara",
+     "lineas": [
+      "“Hoy te traigo una oportunidad de inversión...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Gira la pantalla hacia la cámara",
+     "lineas": [
+      "“...y te la voy a calificar del 1 al 5.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Corte al lote: la camioneta completa. Texto: [2025 Toyota Tacoma] · $[PRECIO]",
+     "lineas": [
+      "“Toyota Tacoma [2025]. Está en $[PRECIO].”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Close-up de los daños, luego interior con Daniela adentro",
+     "lineas": [
+      "“Los daños: [describir SOLO lo que se ve]. Por dentro, perfecta. Es 4x4 y prende y se maneja.” [CONFIRMAR]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela junto al golpe con la cotización del taller en la mano (se ve en pantalla)",
+     "lineas": [
+      "“Según la cotización del taller, en partes son unos $[X]. Todo junto, alrededor de $[TOTAL].” [CONFIRMAR cotización real]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pantallazo de Marketplace con Tacomas parecidas",
+     "lineas": [
+      "“Revisando Marketplace, una parecida en la calle está en unos $[Y].” [CONFIRMAR comparables reales]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela a cámara. Texto grande: “PUNTAJE DE INVERSIÓN: 4.5 / 5”",
+     "lineas": [
+      "“Yo le doy un 4.5 de 5.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“¿Y tú? ¿Te llevarías esta Tacoma? Cuéntame en los comentarios.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Hoy te traigo una oportunidad de inversión... / ...y te la voy a calificar del 1 al 5.",
+    "★ No vas a creer lo que acabo de encontrar... / ...una Tacoma [2025] en $[PRECIO].",
+    "Oportunidad de inversión #1: Toyota Tacoma.",
+    "¿Esta Tacoma vale la pena? / Hagamos los números.",
+    "★ Apuesto a que no sabías esto... / ...cuánto cuesta esta Tacoma en la calle."
+   ],
+   "ctas": [
+    "¿Y tú? ¿Te llevarías esta Tacoma? Cuéntame en los comentarios.",
+    "Dime qué carro quieres que califique en la próxima.",
+    "La ficha completa está en aeofmiami.com.",
+    "Ven a verla con tu mecánico.",
+    "Escríbenos por DM y te pasamos los números completos."
+   ],
+   "notes": [
+    "puede ser una serie fija (“Oportunidad de inversión #1, #2…”) con un carro distinto cada vez. El puntaje es la opinión de Daniela.",
+    "la regla de AE es no dar costos de reparación sin una evaluación real: los $[X] tienen que salir de una cotización real del taller (mostrarla en pantalla) y el precio de la calle, de publicaciones reales de Marketplace (pantallazo). Decir “según la cotización” y “alrededor de”; nunca “queda perfecta”. Si Pablo no quiere mostrar cifras de reparación, se quita el Plano 5."
+   ]
+  },
+  {
+   "w": 4,
+   "cat": "ven",
+   "code": "V2",
+   "title": "¿Cuánto es lo menos?",
+   "pilar": "Ventas (sketch)",
+   "dur": "~45s",
+   "nuevo": false,
+   "ref": "Idea del manager de AE (video 5, grabado con una cabra en lugar de Daniela). POV del cliente, con acento venezolano.",
+   "planos": [
+    {
+     "desc": "POV del cliente llegando al lote (voz en off). Daniela lo recibe",
+     "lineas": [
+      "Cliente: “Buenas tardes. ¿Ustedes son los que venden carros chocados?”",
+      "Daniela (irónica, señalando el lote lleno): “No, chamo, los tenemos de adorno.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela lo lleva hacia un carro",
+     "lineas": [
+      "Cliente: “Es que yo vine porque vi este en internet en $[PRECIO].”",
+      "Daniela: “Y en $[PRECIO] está. Aquí el precio que ves es el precio.” [CONFIRMAR]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Caminando junto al carro",
+     "lineas": [
+      "Cliente: “Ajá, pero explícame qué es lo que ustedes hacen aquí, porque yo veo esos carros todos chocados...”",
+      "Daniela: “Mi pana, sí, son carros chocados. Los compramos, tú los ves y tú decides qué reparas.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Frente al carro. Daniela abre la puerta y lo prende",
+     "lineas": [
+      "Cliente: “¿Y este prende?”",
+      "Daniela: “¿Cómo me vas a preguntar eso? Míralo por dentro.” [CONFIRMAR que prende]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Interior: close-up del tablero",
+     "lineas": [
+      "Daniela: “[X] millas.” [CONFIRMAR]",
+      "Cliente: “Épale, verdad que está fino. Y las bolsas se ven bien y todo... pero, ¿cuánto es lo menos?”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Daniela lo mira seria... y después se ríe y cambia",
+     "lineas": [
+      "“¿Lo menos? Lo menos es que te saque del lote, ¿oíste?... Mira, como eres pana... te lo dejo en el precio que está. Y si te gusta otro, me dices y lo vemos.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre: Daniela a cámara",
+     "lineas": [
+      "“Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "“¿Ustedes son los que venden carros chocados?” / “No, chamo, los tenemos de adorno.”",
+    "Texto: POV: el cliente venezolano negociando",
+    "Texto: La pregunta que más escuchamos: ¿cuánto es lo menos?",
+    "★ Tengo una pregunta... / ...¿cuánto es lo menos?",
+    "Texto: Cuando el cliente te pregunta si el carro prende..."
+   ],
+   "ctas": [
+    "Revisa el inventario en aeofmiami.com y mira las oportunidades que tenemos.",
+    "Caption: Pregunta cuánto es lo menos... por DM 😏",
+    "Caption: Ven a verlo y lo prendes tú mismo.",
+    "Caption: Etiqueta al pana que siempre pregunta “¿cuánto es lo menos?”",
+    "Caption: Este y otros en aeofmiami.com."
+   ],
+   "notes": [
+    "en vez de “el precio de internet es mentira” (idea del manager), Daniela dice “en ese precio está”: regla de AE de precio real. Sin groserías y sin lo del dealer fee: el chiste es que no hay descuento. Precio, millas, que prende y airbags: del carro real, confirmados hoy. El cliente va en off, con acento venezolano."
+   ]
+  },
+  {
+   "cat": "ent",
+   "code": "T4",
+   "title": "Querido Santa",
+   "pilar": "Entretenimiento (navideño) / Ventas",
+   "dur": "~30s",
+   "nuevo": false,
+   "ref": "Formato navideño de “carta a Santa”: la persona lee su lista a cámara. Sin link de referencia.",
+   "planos": [
+    {
+     "desc": "Daniela con gorro de Santa, sentada junto a un carro del lote, con una carta y un bolígrafo, a cámara",
+     "lineas": [
+      "“Querido Santa: este año me porté bien...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Remata, mirada cómplice",
+     "lineas": [
+      "“...bueno, casi. Así que te dejo mi lista.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Se para junto al carro 1. Texto: [Modelo · Año]",
+     "lineas": [
+      "“Primero, esta [modelo]. Con golpe y todo, me encanta.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 2. Texto: [Modelo · Año]",
+     "lineas": [
+      "“Después, este [modelo]... para mi mamá.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carro 3. Texto: [Modelo · Año]. Se ríe",
+     "lineas": [
+      "“Y este... también para mí.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Vuelve a Daniela, dobla la carta",
+     "lineas": [
+      "“Y si no me los traes... me los compro yo aquí en AE.”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Cierre fijo a cámara",
+     "lineas": [
+      "“¿Qué carro le pedirías tú a Santa? Déjalo en los comentarios.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Querido Santa: este año me porté bien... / ...bueno, casi.",
+    "Mi carta a Santa, edición AE.",
+    "★ Casi no publico esto... / ...mi carta a Santa.",
+    "Lo que le pedí a Santa este año (está en el lote).",
+    "Si Santa comprara en AE..."
+   ],
+   "ctas": [
+    "¿Qué carro le pedirías tú a Santa? Déjalo en los comentarios.",
+    "Etiqueta a quien te tiene que regalar un carro 🎄",
+    "Ven a escoger tu regalo al lote.",
+    "Escríbenos el carro de tu lista.",
+    "Todos están en aeofmiami.com."
+   ],
+   "notes": [
+    "video de temporada: publicarlo antes del 25. Una sola locación y Daniela a cámara. Vestuario: gorro de Santa (o un suéter navideño como el de la cabra del manager).",
+    "carros reales del lote con modelo y año en pantalla. Sin precio, para no tener que confirmarlo; si se confirma ese día, se puede agregar."
+   ],
+   "w": 5
+  }
+ ],
+ "checklist": [],
+ "grabacion": {},
+ "banco": {
+  "E3": {
+   "hooks": [
+    "El título: la parte que nadie pregunta.",
+    "★ Esto te puede costar dinero... / ...si no preguntas por el título.",
+    "¿Y si el carro va para otro estado?",
+    "Antes de pagar, pregunta esto.",
+    "Título salvage: cuánto tarda y por qué."
+   ],
+   "ctas": [
+    "Guárdalo para tu próxima compra.",
+    "Pregúntanos por DM por cualquier carro.",
+    "Mándaselo a quien está por comprar.",
+    "¿Qué otra duda tienes del título? Comenta.",
+    "Inventario en aeofmiami.com."
+   ]
+  },
+  "T3": {
+   "hooks": [
+    "Texto: Hoy le vendí a un dealer...",
+    "Texto: Le di de su propia medicina 😏",
+    "Texto: Cuando el cliente es un dealer",
+    "Texto: Lo que hacen los dealers... pero al revés",
+    "Texto: La venta que esperé todo el año"
+   ],
+   "ctas": [
+    "Caption: Tranquilo, a ti te enseñamos todo 😂",
+    "Caption: ¿Te ha pasado comprando un carro? Cuéntanos.",
+    "Caption: Etiqueta a tu amigo dealer.",
+    "Caption: Aquí ves el carro completo antes de pagar.",
+    "Caption: aeofmiami.com"
+   ]
+  },
+  "V3": {
+   "hooks": [
+    "Hagamos los números de esta Tacoma.",
+    "Oportunidad de inversión: ¿la comprarías?",
+    "★ Tengo una pregunta... / ...¿tú te llevarías esta Tacoma?",
+    "Precio, daños y lo que vale en la calle.",
+    "Del 1 al 5, ¿cuánto le das?"
+   ],
+   "ctas": [
+    "Comenta tu puntaje.",
+    "Dime qué carro califico en la próxima.",
+    "Ven a verla con tu mecánico.",
+    "Escríbenos y te pasamos la cotización.",
+    "La ficha está en aeofmiami.com."
+   ]
+  },
+  "V2": {
+   "hooks": [
+    "La pregunta que más escuchamos en el lote...",
+    "Texto: Cuando el cliente es venezolano y quiere negociar",
+    "“¿Y este prende?” / “¿Cómo me vas a preguntar eso?”",
+    "Texto: POV: llegaste al lote a regatear",
+    "★ No vas a creer lo que me preguntó este cliente..."
+   ],
+   "ctas": [
+    "Caption: ¿Tú también preguntas cuánto es lo menos? 😂",
+    "Caption: El precio que ves es el precio. aeofmiami.com",
+    "Caption: Ven a prenderlo tú mismo.",
+    "Caption: Etiqueta al que siempre regatea.",
+    "Caption: Escríbenos por DM el carro que te gustó."
+   ]
+  },
+  "T4": {
+   "hooks": [
+    "Santa, este año quiero carro.",
+    "Mi lista de Navidad está en el lote.",
+    "Querido Santa, edición carros chocados.",
+    "★ No vas a creer lo que le pedí a Santa...",
+    "Lo que va en mi carta este año."
+   ],
+   "ctas": [
+    "Etiqueta a tu Santa 🎅",
+    "Comenta tu regalo soñado.",
+    "Escríbenos el carro de tu lista.",
+    "Ven a verlos antes de Navidad.",
+    "aeofmiami.com 🎄"
+   ]
+  }
+ }
+}
