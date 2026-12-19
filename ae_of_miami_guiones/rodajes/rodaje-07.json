@@ -1,12 +1,12 @@
 {
  "mes": "Rodaje 7",
  "titulo": "Rodaje 7",
- "subtitulo": "5 guiones",
+ "subtitulo": "5 guiones + regalo de fin de año",
  "etiqueta_semana": "Orden",
- "lead": "Guiones de diciembre que faltan por grabar: los 4 del rodaje del domingo y “La mejor venta de mi vida”, que quedó pendiente. El orden de las páginas es el orden sugerido: primero la oficina, después el lote.",
+ "lead": "Guiones de diciembre que faltan por grabar: los 4 del rodaje del domingo y “La mejor venta de mi vida”, que quedó pendiente. Al final va R1 “Gracias, 2026”, el video de fin de año que La Nostra le regala a AE. El orden de las páginas es el orden sugerido: primero la oficina, después el lote.",
  "categorias": {
   "edu": "E3 ¿Cuánto tarda el título?",
-  "ent": "T3 La mejor venta de mi vida · T4 Querido Santa",
+  "ent": "T3 La mejor venta de mi vida · T4 Querido Santa · R1 Gracias, 2026 (regalo)",
   "ven": "V3 Oportunidad de inversión · V2 ¿Cuánto es lo menos?"
  },
  "guiones": [
@@ -408,6 +408,100 @@
     "carros reales del lote con modelo y año en pantalla. Sin precio, para no tener que confirmarlo; si se confirma ese día, se puede agregar."
    ],
    "w": 5
+  },
+  {
+   "w": 6,
+   "cat": "ent",
+   "code": "R1",
+   "title": "Gracias, 2026",
+   "pilar": "Marca / fin de año (video regalo, más largo)",
+   "dur": "~60-75s",
+   "nuevo": true,
+   "estado": "REGALO DE LA NOSTRA — FIN DE AÑO",
+   "ref": "Sin trend de referencia — idea propia. Recap del año con estilo documental: material de archivo de todos los rodajes + tomas nuevas del lote y del equipo.",
+   "planos": [
+    {
+     "desc": "Amanecer en el lote: el portón se abre, plano lento y cinematográfico. Texto: “2026”",
+     "lineas": [
+      "VO de Daniela: “Este año pasó de todo en este lote...”"
+     ],
+     "corte": false
+    },
+    {
+     "desc": "Montaje rápido de archivo: grúas bajando carros, golpes, carros saliendo del lote",
+     "lineas": [
+      "VO: “...carros que llegaron en grúa... y carros que se fueron manejando.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Archivo: entregas de llaves y clientes sonriendo (solo con permiso)",
+     "lineas": [
+      "VO: “Gente que llegó buscando un carro... y se fue con un negocio.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Retratos cortos del equipo mirando a cámara: taller, oficina, ventas, uno por uno",
+     "lineas": [
+      "VO: “Y nada de esto pasa sin el equipo que está aquí todos los días.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Bloopers: 3 o 4 tomas falsas de Daniela de los reels del año",
+     "lineas": [
+      "Texto en pantalla: “...y sin las tomas que nunca vieron 😂”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Atardecer en el lote. Daniela a cámara, tono cálido",
+     "lineas": [
+      "“A todos los que nos escribieron, nos visitaron o nos compraron un carro este año: gracias.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Pablo y el equipo junto al letrero de AE, saludando",
+     "lineas": [
+      "Todos: “¡Feliz año de parte de AE of Miami!” [CONFIRMAR quiénes salen]"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Carros nuevos entrando al lote. Texto: “2027”",
+     "lineas": [
+      "VO: “Y en 2027 vienen más carros, más oportunidades... y más videos.”"
+     ],
+     "corte": true
+    },
+    {
+     "desc": "Card final: “Feliz año nuevo · aeofmiami.com”",
+     "lineas": [
+      "VO: “Feliz año nuevo.”"
+     ],
+     "corte": false
+    }
+   ],
+   "hooks": [
+    "Así fue nuestro 2026.",
+    "★ Casi no publico esto... / ...las tomas que nunca vieron.",
+    "Un año en AE of Miami, en un minuto.",
+    "Lo que pasó en este lote en 2026.",
+    "Gracias, 2026."
+   ],
+   "ctas": [
+    "Feliz año nuevo de parte de todo AE of Miami.",
+    "Etiqueta a alguien que compró aquí este año.",
+    "¿Qué video nuestro fue tu favorito? Comenta.",
+    "Nos vemos en 2027. aeofmiami.com",
+    "Síguenos: en 2027 viene más."
+   ],
+   "notes": [
+    "es el video regalo de La Nostra para AE: más largo y más producido que los demás, con estilo documental y música emotiva (la pone Juan). Se publica el 30 o el 31 de diciembre.",
+    "mezcla material de archivo de todos los rodajes del año con tomas nuevas: amanecer y atardecer en el lote y retratos del equipo. Pedir permiso a clientes y equipo para salir. Si Daniela no está hoy, el Plano 6 se graba otro día o va como texto en pantalla."
+   ]
   }
  ],
  "checklist": [],
@@ -491,6 +585,22 @@
     "Escríbenos el carro de tu lista.",
     "Ven a verlos antes de Navidad.",
     "aeofmiami.com 🎄"
+   ]
+  },
+  "R1": {
+   "hooks": [
+    "Un año, un lote, un equipo.",
+    "De la grúa a las llaves: nuestro 2026.",
+    "Gracias por un año increíble.",
+    "Lo mejor de 2026 en AE.",
+    "El año en que todo cambió en el lote."
+   ],
+   "ctas": [
+    "Caption: Gracias por estar este año. Nos vemos en 2027.",
+    "Caption: Comenta tu momento favorito.",
+    "Caption: Etiqueta a alguien del equipo.",
+    "Caption: Feliz año nuevo 🥂 aeofmiami.com",
+    "Caption: Lo que viene en 2027 va a estar mejor."
    ]
   }
  }
